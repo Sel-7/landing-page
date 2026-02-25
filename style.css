@@ -1,0 +1,49 @@
+body {
+    font-family: Roboto;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 0 70px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    height: 72px;
+}
+
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 16px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.links {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+
+}
+
+.footer {
+    display: flex;
+    margin-top: auto;
+    height: 72px;
+    justify-content: center;
+    align-items: center;
+}
