@@ -61,6 +61,7 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
+    margin-bottom: 72px;
 }
 
 .info-images {
@@ -73,6 +74,31 @@ a {
     flex-wrap: wrap;
     gap: 32px;
     padding: 10px;
+}
+.quote-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 72px;
+}
+
+
+.quote {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 400px;
+}
+
+.quote-text {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.author {
+    margin-left: auto;
 }
 
 .image {
@@ -94,7 +120,16 @@ a {
     padding: 10px;
 }
 
+.prompt {
+    display: flex;
+    justify-content: space-evenly;
+}
 
+.sign-hollow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 .footer {
     display: flex;
