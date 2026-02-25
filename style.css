@@ -11,13 +11,14 @@ body {
     display: flex;
     flex-direction: column;
     flex: 1;
-    padding: 0 70px;
+    width: 1300px;
 }
 
 .header {
     display: flex;
     justify-content: space-between;
     height: 72px;
+    margin-bottom: 72px;
 }
 
 
@@ -39,6 +40,61 @@ a {
     align-items: center;
 
 }
+
+.hero {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 72px;
+}
+
+.hero-image {
+    height: 150px;
+    width: 600px;
+    background-color: grey;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info-images {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-image {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    padding: 10px;
+}
+
+.image {
+    border: 3px solid blue;
+    height: 125px;
+    width: 125px;
+    display: flex;
+    flex: 1 1 auto;
+    gap: 32px;
+    padding: 10px;
+}
+
+.info-text {
+    display: flex;
+    text-align: center;
+    flex-wrap: wrap;
+    width: 125px;
+    gap: 32px;
+    padding: 10px;
+}
+
+
 
 .footer {
     display: flex;
