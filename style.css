@@ -22,6 +22,7 @@ body {
     justify-content: space-between;
     height: 72px;
     padding: 20px 80px;
+    margin-bottom: 72px;
 }
 
 .logo {
@@ -110,7 +111,13 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-bottom: 72px;
+    margin-bottom: 144px;
+}
+
+.info-header {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
 }
 
 .info-images {
@@ -158,6 +165,7 @@ a {
     flex: 1 1 auto;
     gap: 32px;
     padding: 10px;
+    border-radius: 20px;
 }
 
 .info-text {
