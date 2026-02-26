@@ -185,15 +185,39 @@ a {
     padding: 10px;
 }
 
+.prompt-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E5E7EB;
+}
+
 .prompt {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
+    align-items: center;
+    width: 700px;
+    background-color: #3882F6;
+    border-radius: 20px;
+    padding: 30px;
 }
 
 .sign-hollow {
     display: flex;
     justify-content: center;
     align-items: center;
+    
+}
+
+.hollow-signup {
+    border-radius: 20px;
+    border: 3px solid #E5E7EB;
+    background: none;
+    font-family: Roboto;
+    font-weight: 900;
+    font-size: 16px;
+    padding: 10px 30px;
+    color: #E5E7EB;
 }
 
 .footer {
